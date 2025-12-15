@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking — Palestine Travel Company</title>
+</head>
+<body>
+  <header>
+    <h1>Booking</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tour-packages.html">Tour Packages</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Book a Tour</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone">
+      </fieldset>
+
+      <fieldset>
+        <legend>Travel Details</legend>
+        <label for="start">Start date</label>
+        <input type="date" id="start" name="start" required>
+
+        <label for="end">End date</label>
+        <input type="date" id="end" name="end" required>
+
+        <label for="destination">Select destination/package</label>
+        <select id="destination" name="destination">
+          <option value="holy-land">Holy Land Heritage Tour</option>
+          <option value="culinary">Palestinian Culinary Journey</option>
+          <option value="historical">Historical Cities Explorer</option>
+          <option value="complete">Complete Palestine Experience</option>
+          <option value="weekend">Weekend Getaway</option>
+        </select>
+
+        <label for="travelers">Number of travelers</label>
+        <select id="travelers" name="travelers">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5+</option>
+        </select>
+
+        <fieldset>
+          <legend>Tour type</legend>
+          <input type="radio" id="group" name="tourtype" value="group" checked>
+          <label for="group">Group tour</label>
+          <input type="radio" id="private" name="tourtype" value="private">
+          <label for="private">Private tour</label>
+          <input type="radio" id="custom" name="tourtype" value="custom">
+          <label for="custom">Custom tour</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional services</legend>
+          <input type="checkbox" id="hotel" name="services" value="hotel">
+          <label for="hotel">Hotel booking</label>
+          <input type="checkbox" id="guide" name="services" value="guide">
+          <label for="guide">Tour guide</label>
+          <input type="checkbox" id="transport" name="services" value="transport">
+          <label for="transport">Transportation</label>
+          <input type="checkbox" id="meals" name="services" value="meals">
+          <label for="meals">Meals</label>
+        </fieldset>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Notes</legend>
+        <label for="notes">Special requests or comments</label>
+        <textarea id="notes" name="notes" rows="5"></textarea>
+      </fieldset>
+
+      <button type="submit">Submit booking</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Back to Home</a></p>
+  </footer>
+</body>
+</html>
